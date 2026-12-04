@@ -1,0 +1,54 @@
+{
+  "clear": {
+    "clear": {
+      "frames": 600,
+      "gt": 995,
+      "predictions": 1525,
+      "verified_ap50": 0.6321824099474285
+    },
+    "light": {
+      "frames": 600,
+      "gt": 995,
+      "predictions": 1650,
+      "verified_ap50": 0.5987195974938758
+    },
+    "moderate": {
+      "frames": 600,
+      "gt": 995,
+      "predictions": 1760,
+      "verified_ap50": 0.5381107943801955
+    },
+    "heavy": {
+      "frames": 600,
+      "gt": 995,
+      "predictions": 1790,
+      "verified_ap50": 0.37239423267419813
+    }
+  },
+  "rain": {
+    "clear": {
+      "frames": 600,
+      "gt": 995,
+      "predictions": 1887,
+      "verified_ap50": 0.7652325626025892
+    },
+    "light": {
+      "frames": 600,
+      "gt": 995,
+      "predictions": 1940,
+      "verified_ap50": 0.754275463817139
+    },
+    "moderate": {
+      "frames": 600,
+      "gt": 995,
+      "predictions": 2091,
+      "verified_ap50": 0.733802839102721
+    },
+    "heavy": {
+      "frames": 600,
+      "gt": 995,
+      "predictions": 2728,
+      "verified_ap50": 0.6779241120077517
+    }
+  }
+}

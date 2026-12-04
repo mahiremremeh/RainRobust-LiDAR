@@ -1,0 +1,14 @@
+{
+  "debug17": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 232,
+    "min_points": 28629,
+    "mean_points": 30103.29,
+    "boxes_by_horizontal_range": [
+      146,
+      83,
+      3
+    ]
+  }
+}

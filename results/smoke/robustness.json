@@ -1,0 +1,50 @@
+[
+  {
+    "severity": "clear",
+    "Clear training": {
+      "degradation_pp": 0.0,
+      "relative_degradation": 0.0
+    },
+    "Rain training": {
+      "degradation_pp": 0.0,
+      "relative_degradation": 0.0
+    },
+    "rain_training_gain_pp": -10.058670415689432
+  },
+  {
+    "severity": "light",
+    "Clear training": {
+      "degradation_pp": -0.5791835052159078,
+      "relative_degradation": -0.020739561374626205
+    },
+    "Rain training": {
+      "degradation_pp": -1.1379699217003048,
+      "relative_degradation": -0.06368817615093668
+    },
+    "rain_training_gain_pp": -9.499883999205036
+  },
+  {
+    "severity": "moderate",
+    "Clear training": {
+      "degradation_pp": 0.9889007848268072,
+      "relative_degradation": 0.03541082978992317
+    },
+    "Rain training": {
+      "degradation_pp": -0.2572678074068774,
+      "relative_degradation": -0.01439837479325713
+    },
+    "rain_training_gain_pp": -8.812501823455749
+  },
+  {
+    "severity": "heavy",
+    "Clear training": {
+      "degradation_pp": 6.035837386143636,
+      "relative_degradation": 0.21613291606176624
+    },
+    "Rain training": {
+      "degradation_pp": 4.752319453006002,
+      "relative_degradation": 0.26597061370158026
+    },
+    "rain_training_gain_pp": -8.775152482551798
+  }
+]

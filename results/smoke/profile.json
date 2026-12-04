@@ -1,0 +1,10 @@
+{
+  "batch_size": 1,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "steps": 20,
+  "warmup": 5,
+  "mean_ms": 15.145755004778039,
+  "p95_ms": 19.343079990358092,
+  "peak_allocated_mib": 54.14306640625,
+  "peak_reserved_mib": 68.0
+}

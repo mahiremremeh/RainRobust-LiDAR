@@ -1,0 +1,47 @@
+{
+  "dataset": "data/custom-main",
+  "dataset_fingerprints": {
+    "train": {
+      "frames": 1800,
+      "sha256": "3e51a704c3f56516f85f4542851e6657535f86d59733782e712af3e784f7034a"
+    },
+    "val": {
+      "frames": 600,
+      "sha256": "f249ea26800d0ca03c2438eb1e27fb9b5d1ace7bfc0b7549dfb60c46b54b68ac"
+    },
+    "test": {
+      "frames": 600,
+      "sha256": "bdba46cbb611091279a7316000da25a48f37a7321c00aaa5c47a92db07211090"
+    }
+  },
+  "algorithm": "For each split ID in file order: hash ID plus LF, then binary SHA256 of the point file and binary SHA256 of the label file.",
+  "configuration_sha256": {
+    "configs/scenario.yaml": "3d7315fc86d14d7dacd0c4909fdc5b40307a5ed8666befedc728eaf49d503076",
+    "configs/detector.yaml": "d8e865b515e2cc649fb233b95386071b10202fb58522fa3415c7734f9bb16244",
+    "configs/rain.yaml": "15017d1897249a4dca221492e251de038b8ac6b8a29dcffdaf6a2ab1d925ea9e"
+  },
+  "epochs": 30,
+  "batch_size": 1,
+  "optimizer": "AdamW",
+  "family": "compact PointPillars variant",
+  "seed": 17,
+  "python": "3.12.16",
+  "packages": {
+    "torch": "2.4.1+cu121",
+    "numpy": "1.26.4",
+    "shapely": "2.1.2",
+    "pyyaml": "6.0.3"
+  },
+  "checkpoints": {
+    "clear": {
+      "epochs": 30,
+      "updates": 54000,
+      "sha256": "0a5b83a55b5593f440e774f40ec0aa4118842cb7177fff7ca630ca9110bedfa6"
+    },
+    "rain": {
+      "epochs": 30,
+      "updates": 54000,
+      "sha256": "43f3866241b7b50e2498e664125c3e590b8ea68bb9b9a40ee6d8f5d093a3a506"
+    }
+  }
+}

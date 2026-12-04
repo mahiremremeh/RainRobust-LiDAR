@@ -1,0 +1,9 @@
+{
+  "device": "cpu",
+  "training_frames": 3,
+  "validation_frames": 1,
+  "epochs": 2,
+  "mode": "rain",
+  "identical_model_tensors": 24,
+  "identical_optimizer_states": 24
+}

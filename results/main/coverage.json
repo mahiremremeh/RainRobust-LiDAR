@@ -1,0 +1,362 @@
+{
+  "run1000": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 120,
+    "min_points": 28873,
+    "mean_points": 29669.11,
+    "boxes_by_horizontal_range": [
+      100,
+      20,
+      0
+    ]
+  },
+  "run1001": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 187,
+    "min_points": 25654,
+    "mean_points": 26027.21,
+    "boxes_by_horizontal_range": [
+      93,
+      33,
+      61
+    ]
+  },
+  "run1002": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 26622,
+    "mean_points": 27762.64,
+    "boxes_by_horizontal_range": [
+      93,
+      7,
+      100
+    ]
+  },
+  "run1003": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 300,
+    "min_points": 26268,
+    "mean_points": 26424.56,
+    "boxes_by_horizontal_range": [
+      100,
+      100,
+      100
+    ]
+  },
+  "run1004": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 27799,
+    "mean_points": 28959.63,
+    "boxes_by_horizontal_range": [
+      62,
+      42,
+      96
+    ]
+  },
+  "run1005": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 100,
+    "min_points": 24731,
+    "mean_points": 25741.26,
+    "boxes_by_horizontal_range": [
+      0,
+      100,
+      0
+    ]
+  },
+  "run1006": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 283,
+    "min_points": 26530,
+    "mean_points": 26992.84,
+    "boxes_by_horizontal_range": [
+      36,
+      152,
+      95
+    ]
+  },
+  "run1007": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 24466,
+    "mean_points": 24700.42,
+    "boxes_by_horizontal_range": [
+      93,
+      9,
+      98
+    ]
+  },
+  "run1008": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 101,
+    "min_points": 27290,
+    "mean_points": 28694.11,
+    "boxes_by_horizontal_range": [
+      0,
+      100,
+      1
+    ]
+  },
+  "run1009": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 162,
+    "min_points": 25585,
+    "mean_points": 26125.77,
+    "boxes_by_horizontal_range": [
+      89,
+      40,
+      33
+    ]
+  },
+  "run1010": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 127,
+    "min_points": 27001,
+    "mean_points": 27307.02,
+    "boxes_by_horizontal_range": [
+      100,
+      0,
+      27
+    ]
+  },
+  "run1011": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 26663,
+    "mean_points": 27064.57,
+    "boxes_by_horizontal_range": [
+      0,
+      144,
+      56
+    ]
+  },
+  "run1012": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 100,
+    "min_points": 26003,
+    "mean_points": 27223.74,
+    "boxes_by_horizontal_range": [
+      15,
+      85,
+      0
+    ]
+  },
+  "run1013": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 25432,
+    "mean_points": 26443.2,
+    "boxes_by_horizontal_range": [
+      92,
+      12,
+      96
+    ]
+  },
+  "run1014": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 26464,
+    "mean_points": 26604.75,
+    "boxes_by_horizontal_range": [
+      93,
+      12,
+      95
+    ]
+  },
+  "run1015": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 27623,
+    "mean_points": 28143.8,
+    "boxes_by_horizontal_range": [
+      0,
+      103,
+      97
+    ]
+  },
+  "run1016": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 162,
+    "min_points": 29867,
+    "mean_points": 30189.54,
+    "boxes_by_horizontal_range": [
+      100,
+      34,
+      28
+    ]
+  },
+  "run1017": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 300,
+    "min_points": 28046,
+    "mean_points": 28278.5,
+    "boxes_by_horizontal_range": [
+      100,
+      100,
+      100
+    ]
+  },
+  "run1018": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 26444,
+    "mean_points": 26947.7,
+    "boxes_by_horizontal_range": [
+      93,
+      18,
+      89
+    ]
+  },
+  "run1019": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 100,
+    "min_points": 26745,
+    "mean_points": 26947.84,
+    "boxes_by_horizontal_range": [
+      0,
+      100,
+      0
+    ]
+  },
+  "run1020": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 24715,
+    "mean_points": 25504.57,
+    "boxes_by_horizontal_range": [
+      0,
+      100,
+      100
+    ]
+  },
+  "run1021": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 25961,
+    "mean_points": 27135.18,
+    "boxes_by_horizontal_range": [
+      0,
+      100,
+      100
+    ]
+  },
+  "run1022": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 25949,
+    "mean_points": 26985.68,
+    "boxes_by_horizontal_range": [
+      19,
+      84,
+      97
+    ]
+  },
+  "run1023": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 100,
+    "min_points": 24731,
+    "mean_points": 25741.46,
+    "boxes_by_horizontal_range": [
+      100,
+      0,
+      0
+    ]
+  },
+  "run1024": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 157,
+    "min_points": 29739,
+    "mean_points": 29953.87,
+    "boxes_by_horizontal_range": [
+      37,
+      86,
+      34
+    ]
+  },
+  "run1025": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 25607,
+    "mean_points": 26365.0,
+    "boxes_by_horizontal_range": [
+      21,
+      79,
+      100
+    ]
+  },
+  "run1026": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 113,
+    "min_points": 27613,
+    "mean_points": 28099.86,
+    "boxes_by_horizontal_range": [
+      100,
+      2,
+      11
+    ]
+  },
+  "run1027": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 25167,
+    "mean_points": 26824.83,
+    "boxes_by_horizontal_range": [
+      3,
+      97,
+      100
+    ]
+  },
+  "run1028": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 138,
+    "min_points": 27395,
+    "mean_points": 28033.38,
+    "boxes_by_horizontal_range": [
+      62,
+      41,
+      35
+    ]
+  },
+  "run1029": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 200,
+    "min_points": 23865,
+    "mean_points": 24511.37,
+    "boxes_by_horizontal_range": [
+      93,
+      22,
+      85
+    ]
+  }
+}

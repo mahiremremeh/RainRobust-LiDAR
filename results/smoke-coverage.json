@@ -1,0 +1,62 @@
+{
+  "ep17": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 227,
+    "min_points": 28629,
+    "mean_points": 30129.98,
+    "boxes_by_horizontal_range": [
+      135,
+      72,
+      20
+    ]
+  },
+  "ep18": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 134,
+    "min_points": 28106,
+    "mean_points": 30410.74,
+    "boxes_by_horizontal_range": [
+      89,
+      45,
+      0
+    ]
+  },
+  "ep19": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 277,
+    "min_points": 27971,
+    "mean_points": 28117.06,
+    "boxes_by_horizontal_range": [
+      107,
+      92,
+      78
+    ]
+  },
+  "ep20": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 171,
+    "min_points": 22630,
+    "mean_points": 23492.88,
+    "boxes_by_horizontal_range": [
+      124,
+      45,
+      2
+    ]
+  },
+  "ep21": {
+    "frames": 100,
+    "empty_frames": 0,
+    "boxes": 232,
+    "min_points": 27231,
+    "mean_points": 28252.68,
+    "boxes_by_horizontal_range": [
+      87,
+      74,
+      71
+    ]
+  }
+}

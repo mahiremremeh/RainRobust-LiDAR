@@ -1,0 +1,5 @@
+# Experimental alpha (1/m), dropout scale, radial sigma (m), replacement probability
+clear:    {alpha: 0, dropout: 0, sigma: 0, scatter: 0}
+light:    {alpha: 0.002, dropout: 0.12, sigma: 0.02, scatter: 0.005}
+moderate: {alpha: 0.006, dropout: 0.32, sigma: 0.06, scatter: 0.02}
+heavy:    {alpha: 0.014, dropout: 0.64, sigma: 0.12, scatter: 0.06}

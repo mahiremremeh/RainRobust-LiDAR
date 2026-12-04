@@ -1,0 +1,10 @@
+# Acer Nitro 16 AN16-41. One scene per step, FP32, same backbone.
+range: [0, -26, -4, 52, 26, 4]
+resolution: 0.25
+max_points: 32
+max_pillars: 9000
+epochs: 30
+learning_rate: 0.001
+rain_probability: 0.5
+seed: 17
+fused_adamw: false

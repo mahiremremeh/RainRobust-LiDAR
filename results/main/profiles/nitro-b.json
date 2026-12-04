@@ -1,0 +1,17 @@
+{
+  "batch_size": 1,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "config": "configs\\rtx4060-laptop.yaml",
+  "precision": "float32",
+  "fused_adamw": true,
+  "gpu_total_mib": 8187.5,
+  "gpu_free_before_warmup_mib": 7112.0,
+  "largest_raw_scan": "run1008-00002029",
+  "mean_loss": 1.6750483651955923,
+  "steps": 120,
+  "warmup": 5,
+  "mean_ms": 14.84266083377103,
+  "p95_ms": 19.990764981776007,
+  "peak_allocated_mib": 54.9501953125,
+  "peak_reserved_mib": 68.0
+}

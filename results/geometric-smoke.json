@@ -1,0 +1,122 @@
+{
+  "clear": {
+    "3d_0.5": {
+      "ap": 0.0,
+      "gt": 232,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fp_per_frame": 16.96,
+      "fn": 232,
+      "localization_m": null
+    },
+    "3d_0.7": {
+      "ap": 0.0,
+      "gt": 232,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fp_per_frame": 16.96,
+      "fn": 232,
+      "localization_m": null
+    },
+    "bev_0.5": {
+      "ap": 0.0,
+      "gt": 232,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fp_per_frame": 16.96,
+      "fn": 232,
+      "localization_m": null
+    },
+    "mean_cpu_ms": 67.80280699953437
+  },
+  "light": {
+    "3d_0.5": {
+      "ap": 0.0,
+      "gt": 232,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fp_per_frame": 17.09,
+      "fn": 232,
+      "localization_m": null
+    },
+    "3d_0.7": {
+      "ap": 0.0,
+      "gt": 232,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fp_per_frame": 17.09,
+      "fn": 232,
+      "localization_m": null
+    },
+    "bev_0.5": {
+      "ap": 3.027825718351652e-05,
+      "gt": 232,
+      "precision": 0.0011702750146284377,
+      "recall": 0.008620689655172414,
+      "fp_per_frame": 17.07,
+      "fn": 230,
+      "localization_m": 0.5940009963456012
+    },
+    "mean_cpu_ms": 69.54499799816404
+  },
+  "moderate": {
+    "3d_0.5": {
+      "ap": 0.0,
+      "gt": 232,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fp_per_frame": 17.14,
+      "fn": 232,
+      "localization_m": null
+    },
+    "3d_0.7": {
+      "ap": 0.0,
+      "gt": 232,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fp_per_frame": 17.14,
+      "fn": 232,
+      "localization_m": null
+    },
+    "bev_0.5": {
+      "ap": 2.8248188584906993e-05,
+      "gt": 232,
+      "precision": 0.0011668611435239206,
+      "recall": 0.008620689655172414,
+      "fp_per_frame": 17.12,
+      "fn": 230,
+      "localization_m": 0.6115144520074287
+    },
+    "mean_cpu_ms": 64.8056470011943
+  },
+  "heavy": {
+    "3d_0.5": {
+      "ap": 0.0,
+      "gt": 232,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fp_per_frame": 15.7,
+      "fn": 232,
+      "localization_m": null
+    },
+    "3d_0.7": {
+      "ap": 0.0,
+      "gt": 232,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fp_per_frame": 15.7,
+      "fn": 232,
+      "localization_m": null
+    },
+    "bev_0.5": {
+      "ap": 3.188724669568406e-05,
+      "gt": 232,
+      "precision": 0.0012738853503184713,
+      "recall": 0.008620689655172414,
+      "fp_per_frame": 15.68,
+      "fn": 230,
+      "localization_m": 0.7177981332241306
+    },
+    "mean_cpu_ms": 47.97818300052313
+  }
+}

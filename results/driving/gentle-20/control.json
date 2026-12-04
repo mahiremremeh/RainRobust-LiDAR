@@ -1,0 +1,63 @@
+{
+  "cte_mae": 0.0756234811197544,
+  "cte_rmse": 0.10668596274183917,
+  "cte_p95": 0.29690790235481446,
+  "cte_max": 0.3441008245702051,
+  "speed_mae_kmh": 1.7634087995577368,
+  "controller_ms": 0.23275312360055977,
+  "frequency_hz": 9.99999985098839,
+  "config": {
+    "map": "Town04",
+    "seed": 17,
+    "frames": 100,
+    "step": 0.1,
+    "speed_kmh": 30,
+    "traffic": 5,
+    "channels": 32,
+    "range_m": 60,
+    "points_per_second": 320000,
+    "height_m": 1.8,
+    "precipitation": 0,
+    "wheelbase": 2.85,
+    "max_steer_deg": 65,
+    "lookahead_base": 3.5,
+    "lookahead_gain": 0.45,
+    "pid": [
+      0.32,
+      0.06,
+      0.015
+    ],
+    "cars": [
+      "vehicle.tesla.model3",
+      "vehicle.audi.tt",
+      "vehicle.lincoln.mkz_2020"
+    ]
+  },
+  "seed": 204,
+  "traffic_spawned": 0,
+  "frames": 160,
+  "speed_kmh": 20,
+  "initial_offset": 0.35,
+  "road": "gentle",
+  "heading_span_deg": 24.488281249999996,
+  "route_waypoints": 86,
+  "route_finished": true,
+  "weather": {
+    "cloudiness": 10.0,
+    "dust_storm": 0.0,
+    "fog_density": 40.0,
+    "fog_distance": 60.0,
+    "fog_falloff": 2.0,
+    "mie_scattering_scale": 0.029999999329447746,
+    "precipitation": 0.0,
+    "precipitation_deposits": 10.0,
+    "rayleigh_scattering_scale": 0.03310000151395798,
+    "scattering_intensity": 1.0,
+    "sun_altitude_angle": 60.0,
+    "sun_azimuth_angle": 150.0,
+    "wetness": 30.0,
+    "wind_intensity": 30.0
+  },
+  "collisions": 0,
+  "server": "0.9.16"
+}

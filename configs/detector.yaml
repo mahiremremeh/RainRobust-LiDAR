@@ -1,0 +1,8 @@
+range: [0, -26, -4, 52, 26, 4]
+resolution: 0.25
+max_points: 32
+max_pillars: 9000
+epochs: 40
+learning_rate: 0.001
+rain_probability: 0.5
+seed: 17
