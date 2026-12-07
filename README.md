@@ -5,7 +5,9 @@ Can a detector trained with synthetic return loss, range noise and atmospheric c
 
 ## Main result
 
-Across 600 held-out Town04 scans (995 clean-reference boxes), heavy synthetic rain reduced clear-trained AP3D@0.5 from **63.22% to 37.24%**. Rain-augmented training achieved **67.79%** under heavy corruption, a **30.55 percentage-point gain** over clean-only training. In clear conditions it achieved **76.52%**. Both models received 54,000 optimizer updates; these measurements cover one split and initialization.
+On 600 held-out Town04 scans from six episodes (995 reference boxes), the rain-augmented detector achieved **67.79% vehicle AP3D@0.5 under heavy synthetic rain**, compared with **37.24%** for the clean-trained detector. On the same scans before corruption, the models scored **76.52%** and **63.22%**, respectively. Both models received 54,000 optimizer updates.
+
+The clean-trained model lost **25.98 percentage points** from clear to heavy corruption. The augmented model lost **8.73 points**. Its smaller drop shows greater robustness to this simulator corruption on one split and training seed. Its advantage on clear scans also means that general benefits of data augmentation could explain part of the heavy-condition gain. A third model trained with general-purpose augmentation would help distinguish those effects. Transfer to real rain remains untested.
 
 ![Vehicle AP3D at IoU 0.5 across four synthetic conditions](results/main/ap.png)
 
